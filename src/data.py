@@ -31,6 +31,7 @@ def build_preprocessor() -> ColumnTransformer:
             ("cat", OneHotEncoder(drop="first", sparse_output=False), CAT_COLS),
             ("num", "passthrough", NUM_COLS),
         ],
+        remainder="passthrough",
         verbose_feature_names_out=False,
     )
     return preprocessor.set_output(transform="pandas")
