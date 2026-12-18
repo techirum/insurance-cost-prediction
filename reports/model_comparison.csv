@@ -1,0 +1,5 @@
+model,MAE,RMSE,RMSE_std,R2
+Linear (raw),4392.59,6297.12,628.77,0.72
+Linear (engineered),2648.72,4662.39,674.35,0.85
+Random Forest (raw),2784.72,4828.57,655.75,0.83
+Gradient Boosting (raw),2817.74,4857.34,710.69,0.83
